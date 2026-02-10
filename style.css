@@ -110,6 +110,22 @@ nav {
     background: #2980b9;
 }
 
+/* About Section Styles */
+.about-text ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin-top: 15px;
+}
+
+.about-text li {
+    margin-bottom: 10px;
+    padding-left: 15px;
+    border-left: 3px solid var(--primary-color);
+    background: rgba(52, 152, 219, 0.05);
+    padding: 10px 15px;
+    border-radius: 0 5px 5px 0;
+}
+
 /* Sections */
 .section {
     padding: 80px 0;
